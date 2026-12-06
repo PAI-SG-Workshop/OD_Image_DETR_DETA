@@ -1,0 +1,11 @@
+{
+ "model": "DETA",
+ "mAP50": 0.9576,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/deta/configs/deta_r50_5scale_12ep_bs8.py",
+ "init": "deta_r50_5scale_12ep_bs8.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}
